@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+section {
+    padding: 40px;
+}
+
+h2 {
+    color: #003366;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}#temaBtn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffd700;
+    color: #003366;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#temaBtn:hover {
+    opacity: 0.9;
+}
+
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode .card {
+    background: #3a3a3a;
+    box-shadow: 0 2px 10px rgba(255,255,255,0.05);
+}
+
+.dark-mode .card p,
+.dark-mode .card li,
+.dark-mode .card strong,
+.dark-mode .card h3 {
+    color: white;
+}
+
+.dark-mode h2 {
+    color: #ffd700;
+}.card {
+    .card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+}
+
+section {
+    section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+}
+
+h2 {
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background: #003366;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0055aa;
+}#temaBtn {
+    background: #ffd700;
+    color: #003366;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#temaBtn:hover {
+    background: #ffcc00;
+}.dark-mode a {
+    color: #66b3ff;
+}
+
+.dark-mode a:visited {
+    color: #66b3ff;
+}
+
+.dark-mode a:hover {
+    color: #99ccff;
+}
